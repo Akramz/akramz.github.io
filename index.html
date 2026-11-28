@@ -20,7 +20,11 @@ permalink: /
 <div class="place" id="{{ place.id }}">
 <div class="row">
 {%- for photo in place.photos %}
-<img loading="lazy" src="{{ photo.src | relative_url }}" alt="{{ photo.alt }}" width="{{ photo.w }}" height="{{ photo.h }}" style="flex-grow: {{ photo.w | times: 1.0 | divided_by: photo.h | round: 3 }}">
+{%- assign small = photo.src | replace: ".webp", "-600.webp" | relative_url %}
+<picture style="flex-grow: {{ photo.w | times: 1.0 | divided_by: photo.h | round: 3 }}">
+<source media="(max-width: 760px)" srcset="{{ small }}">
+<img loading="lazy" decoding="async" src="{{ photo.src | relative_url }}" srcset="{{ small }} 600w, {{ photo.src | relative_url }} {{ photo.w }}w" sizes="34vw" alt="{{ photo.alt }}" width="{{ photo.w }}" height="{{ photo.h }}">
+</picture>
 {%- endfor %}
 </div>
 <p>{{ place.name }}. <a href="#">close</a></p>
@@ -60,9 +64,9 @@ permalink: /
 </ul>
 
 <h2>Hobbies</h2>
-<p>Languages: {{ site.data.hobbies.languages }}</p>
 <p>Sports: {{ site.data.hobbies.sports }}</p>
 <p>Reading: my books are on <a href="https://goodreads.com/akramzz" target="_blank">Goodreads</a>.</p>
+<p>Languages: {{ site.data.hobbies.languages }}</p>
 <details>
 <summary>People I read</summary>
 <ul>

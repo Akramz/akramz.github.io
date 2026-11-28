@@ -5,7 +5,9 @@
 .place:not(:target) { display: none; }
 img { max-width: 100%; height: auto; }
 .row { display: flex; gap: 4px; }
-.row img { flex-basis: 0; min-width: 0; }
+.row picture { flex-basis: 0; min-width: 0; }
+.row img { display: block; width: 100%; background: #eee; }
+@media (max-width: 760px) { .row { flex-direction: column; } .row picture { flex-basis: auto; } }
 pre { overflow-x: auto; }
 summary { padding: .3em 0; cursor: pointer; }
 </style>
