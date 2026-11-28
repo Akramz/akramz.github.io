@@ -13,12 +13,6 @@ gem "jekyll", "~> 4.3.4"
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
   gem "jekyll-seo-tag"
-  # The "no-style-please" theme is pulled from GitHub via `remote_theme` in
-  # _config.yml (riggraz/no-style-please); this plugin enables that locally.
-  gem "jekyll-remote-theme"
-  # The no-style-please theme declares jektex (KaTeX math) as a runtime theme
-  # dependency; Jekyll 4 requires it at boot. (GitHub Pages ignores it in prod.)
-  gem "jektex"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem

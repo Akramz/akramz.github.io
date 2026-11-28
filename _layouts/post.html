@@ -6,7 +6,7 @@ layout: default
 
 <article>
   <p class="post-meta">
-    <time datetime="{{ page.date }}">{{ page.date | date: site.theme_config.date_format }}</time>
+    <time datetime="{{ page.date }}">{{ page.date | date: "%Y-%m-%d" }}</time>
     <span class="count-slot" data-count-path="{{ page.url | relative_url }}"></span>
   </p>
   
@@ -18,7 +18,7 @@ layout: default
   <footer class="post-footer">
     <button type="button" class="upvote" data-upvote-key="upvote-{{ page.url | slugify }}"
             aria-pressed="false" aria-label="Upvote this post" title="Upvote this post">
-      <svg class="upvote-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+      <svg class="upvote-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
         <path d="M8 2 L14 8 L11 8 L11 14 L5 14 L5 8 L2 8 Z"/>
       </svg>
       <span class="upvote-count" aria-live="polite">0</span>

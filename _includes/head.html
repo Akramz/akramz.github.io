@@ -24,7 +24,7 @@
   {%-feed_meta-%}
 
   <link rel="icon" type="image/svg+xml" href="{{ "/assets/favicon.svg" | relative_url }}" />
-  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}" />
+  {% include style.html %}
 
   {%-if site.goat_counter-%}
   <!-- single source of truth for counters.js (read side) — rendered in all environments -->

@@ -1,0 +1,13 @@
+- id: kenya
+  name: Kenya
+  photos:
+    - { src: /assets/places/kenya-1.jpg, w: 1200, h: 900, alt: "Green tea fields on a hill in Kenya." }
+    - { src: /assets/places/kenya-2.jpg, w: 1200, h: 901, alt: "A tabby cat peeking out of a folded blanket." }
+    - { src: /assets/places/kenya-3.jpg, w: 900, h: 1200, alt: "Me and a friend at dinner." }
+    - { src: /assets/places/kenya-4.jpg, w: 1200, h: 1200, alt: "A group photo at the Amboseli Serena Safari Lodge sign." }
+- id: morocco
+  name: Morocco
+  photos:
+    - { src: /assets/places/morocco-1.jpg, w: 1200, h: 901, alt: "Two hikers on a snowy mountain trail." }
+    - { src: /assets/places/morocco-2.jpg, w: 1200, h: 901, alt: "Sunset over desert sand dunes." }
+    - { src: /assets/places/morocco-3.jpg, w: 1200, h: 900, alt: "A selfie of me in front of red-roofed buildings." }
