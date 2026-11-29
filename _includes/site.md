@@ -2,7 +2,7 @@
 
 > Applied research scientist at Microsoft's AI for Good Lab working on geospatial machine learning: satellite imagery to maps for agriculture, disasters, and public goods. This is his personal site: open-source code, papers, and blog posts.
 
-Pages: [About]({{ '/about/' | absolute_url }}) · [Contact]({{ '/contact/' | absolute_url }}) · [Privacy]({{ '/privacy/' | absolute_url }}) · [Sitemap]({{ '/sitemap.xml' | absolute_url }}) · [RSS]({{ '/feed.xml' | absolute_url }})
+Pages: [Contact]({{ '/contact/' | absolute_url }}) · [Privacy]({{ '/privacy/' | absolute_url }}) · [Sitemap]({{ '/sitemap.xml' | absolute_url }}) · [RSS]({{ '/feed.xml' | absolute_url }})
 {%- assign d = site.data.impact %}
 
 ## Papers

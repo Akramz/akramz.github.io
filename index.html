@@ -31,6 +31,8 @@ permalink: /
 </div>
 {%- endfor %}
 
+<p>I'm Akram Zaytar, I work on geospatial AI: turning satellite imagery into useful information that people in agriculture, disaster response, and public policy can use. My recent work covers agricultural mapping, global urban mapping, data-efficient methods in remote sensing, and using AI agents for Geospatial work.</p>
+
 <h2>Papers</h2>
 <ul>
 {%- assign papers = d.papers | sort: "date" | reverse -%}
@@ -78,7 +80,7 @@ permalink: /
 
 </main>
 
-<footer><a href="{{ '/about/' | relative_url }}">about</a> · <a href="{{ '/contact/' | relative_url }}">contact</a> · <a href="{{ '/privacy/' | relative_url }}">privacy</a> · <a href="{{ '/ai4g/' | relative_url }}">ai for (public) goods</a> · <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></footer>
+<footer><a href="{{ '/contact/' | relative_url }}">contact</a> · <a href="{{ '/privacy/' | relative_url }}">privacy</a> · <a href="{{ '/ai4g/' | relative_url }}">ai for (public) goods</a> · <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></footer>
 
 {%- if site.goat_counter and jekyll.environment == "production" -%}{%- include goat_counter.html -%}{%- endif %}
 </body>
