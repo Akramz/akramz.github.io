@@ -8,11 +8,11 @@ Pages: [Contact]({{ '/contact/' | absolute_url }}) · [Privacy]({{ '/privacy/' |
 ## Papers
 {% assign papers = d.papers | sort: "date" | reverse -%}
 {%- for p in papers %}
-- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.venue }}, {{ p.date | slice: 0, 4 }}{% if p.citations > 0 %}, {{ p.citations }} citations{% endif %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {% if p.venue_url %}[{{ p.venue }}]({{ p.venue_url }}){% else %}{{ p.venue }}{% endif %}, {{ p.date | slice: 0, 4 }}{% if p.citations > 0 %}, {{ p.citations }} citations{% endif %}
 {%- endfor %}
 
 ## Code
-{% assign code = d.code | sort: "stars" | reverse -%}
+{% assign code = d.code | sort: "created" | reverse -%}
 {%- for p in code %}
 - [{{ p.name }}]({{ p.url | absolute_url }}): {{ p.desc }}{% if p.stars > 0 %} ★ {{ p.stars }}{% endif %}
 {%- endfor %}

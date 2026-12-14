@@ -37,13 +37,13 @@ permalink: /
 <ul>
 {%- assign papers = d.papers | sort: "date" | reverse -%}
 {%- for p in papers %}
-<li><a href="{{ p.url | relative_url }}" target="_blank">{{ p.title }}</a> ({{ p.venue }}, {{ p.date | slice: 0, 4 }})</li>
+<li><a href="{{ p.url | relative_url }}" target="_blank">{{ p.title }}</a> ({% if p.venue_url %}<a href="{{ p.venue_url }}" target="_blank">{{ p.venue }}</a>{% else %}{{ p.venue }}{% endif %}, {{ p.date | slice: 0, 4 }})</li>
 {%- endfor %}
 </ul>
 
 <h2>GitHub</h2>
 <ul>
-{%- assign code = d.code | sort: "stars" | reverse -%}
+{%- assign code = d.code | sort: "created" | reverse -%}
 {%- for p in code %}
 <li><a href="{{ p.url | relative_url }}" target="_blank">{{ p.name }}</a>: {{ p.desc }}{% if p.stars > 0 %} ★&nbsp;{{ p.stars }}{% endif %}</li>
 {%- endfor %}

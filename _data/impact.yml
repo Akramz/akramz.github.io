@@ -1,72 +1,89 @@
 code:
+  - name: "DIRA"
+    url: "https://github.com/microsoft/DIRA"
+    created: "2026-12-11"
+    desc: "Agents that turn satellite imagery into maps, and check their own work."
+    stars: 4
   - name: "Hands-on ML notes"
     url: "https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"
+    created: "2019-09-27"
     desc: "Notes and exercise solutions for Hands-On ML, Part I."
-    stars: 1083
+    stars: 1085
   - name: "building-damage-assessment"
     url: "https://github.com/microsoft/building-damage-assessment"
+    created: "2024-09-30"
     desc: "Map post-disaster damaged buildings."
     stars: 165
   - name: "buildings"
     url: "https://github.com/microsoft/buildings"
+    created: "2025-11-12"
     desc: "Global building density & height maps."
-    stars: 86
+    stars: 85
   - name: "end-to-end-gee"
     url: "https://github.com/Akramz/end-to-end-gee"
+    created: "2021-06-19"
     desc: "End-to-end Google Earth Engine, in notebooks."
     stars: 78
   - name: "pytorch-cloud-geotiff-optimization"
     url: "https://github.com/microsoft/pytorch-cloud-geotiff-optimization"
+    created: "2025-06-06"
     desc: "Fast GPU training on cloud GeoTIFFs."
     stars: 60
   - name: "data-centric-satellite-segmentation"
     url: "https://github.com/microsoft/data-centric-satellite-segmentation"
+    created: "2025-03-19"
     desc: "Sample EO training data under a budget."
     stars: 57
   - name: "GeoFaham"
     url: "https://github.com/microsoft/GeoFaham"
+    created: "2026-03-10"
     desc: "Ask geospatial questions in plain language; AI agents do the work."
-    stars: 48
+    stars: 52
   - name: "Sims"
     url: "https://github.com/microsoft/Sims"
+    created: "2024-09-12"
     desc: "Interactive geospatial feature discovery."
     stars: 51
   - name: "interactive_geospatial_mapping"
     url: "https://github.com/GeoAIAfrica/interactive_geospatial_mapping"
+    created: "2024-02-27"
     desc: "AMLD 2024 geospatial workshop."
     stars: 21
   - name: "rice-irrigation-mapping-s1s2"
     url: "https://github.com/microsoft/rice-irrigation-mapping-s1s2"
+    created: "2025-10-16"
     desc: "Rice irrigation mapping from Sentinel-1/2."
-    stars: 13
+    stars: 14
   - name: "PaPPI"
     url: "https://github.com/microsoft/PaPPI"
+    created: "2026-10-07"
     desc: "Audit crop-map accuracy when field labels are biased."
     stars: 9
   - name: "dotfiles"
     url: "https://github.com/Akramz/dotfiles"
+    created: "2026-10-17"
     desc: "My OS + coding-agent setup."
-    stars: 4
+    stars: 5
   - name: "ccai-food-security-tutorial"
     url: "https://github.com/Akramz/ccai-food-security-tutorial"
+    created: "2026-07-14"
     desc: "Climate Change AI food-security tutorial."
     stars: 4
   - name: "html-explain"
     url: "https://github.com/Akramz/html-explain"
+    created: "2026-11-01"
     desc: "Explain systems as diagrams you annotate."
     stars: 2
   - name: "template"
     url: "https://github.com/Akramz/template"
+    created: "2026-10-27"
     desc: "Agent-ready Python research repos."
     stars: 1
   - name: "mpc"
     url: "https://github.com/Akramz/mpc"
+    created: "2026-10-28"
     desc: "Let AI agents read Planetary Computer data."
     stars: 1
-  - name: "wispr-cli"
-    url: "https://github.com/Akramz/wispr-cli"
-    desc: "Wispr Flow meetings & notes for agents."
-    stars: 0
 
 papers:
   - title: "Sequence to Sequence Weather Forecasting with Long Short-Term Memory Recurrent Neural Networks"
@@ -109,6 +126,12 @@ papers:
     venue: "arXiv"
     date: "2026-10-31"
     url: "/assets/papers/2026-crop-map-evaluation-sampling-bias.pdf"
+  - title: "DIRA: An Agentic Feedback Loop for Earth Mapping"
+    citations: 0
+    venue: "Microsoft"
+    venue_url: "https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/"
+    date: "2026-12-14"
+    url: "/assets/papers/2026-dira-agentic-feedback-loop-earth-mapping.pdf"
 
 talks:
   - title: "Agriculture and Food Security module: tutorial and host"
