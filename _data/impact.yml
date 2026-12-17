@@ -1,9 +1,10 @@
 code:
   - name: "DIRA"
     url: "https://github.com/microsoft/DIRA"
+    pin: 1
     created: "2026-12-11"
     desc: "Agents that turn satellite imagery into maps, and check their own work."
-    stars: 4
+    stars: 34
   - name: "Hands-on ML notes"
     url: "https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"
     created: "2019-09-27"
@@ -11,11 +12,13 @@ code:
     stars: 1085
   - name: "building-damage-assessment"
     url: "https://github.com/microsoft/building-damage-assessment"
+    pin: 3
     created: "2024-09-30"
     desc: "Map post-disaster damaged buildings."
     stars: 165
   - name: "buildings"
     url: "https://github.com/microsoft/buildings"
+    pin: 2
     created: "2025-11-12"
     desc: "Global building density & height maps."
     stars: 85
@@ -26,16 +29,19 @@ code:
     stars: 78
   - name: "pytorch-cloud-geotiff-optimization"
     url: "https://github.com/microsoft/pytorch-cloud-geotiff-optimization"
+    pin: 5
     created: "2025-06-06"
     desc: "Fast GPU training on cloud GeoTIFFs."
     stars: 60
   - name: "data-centric-satellite-segmentation"
     url: "https://github.com/microsoft/data-centric-satellite-segmentation"
+    pin: 4
     created: "2025-03-19"
     desc: "Sample EO training data under a budget."
     stars: 57
   - name: "GeoFaham"
     url: "https://github.com/microsoft/GeoFaham"
+    pin: 6
     created: "2026-03-10"
     desc: "Ask geospatial questions in plain language; AI agents do the work."
     stars: 52
@@ -63,7 +69,7 @@ code:
     url: "https://github.com/Akramz/dotfiles"
     created: "2026-10-17"
     desc: "My OS + coding-agent setup."
-    stars: 5
+    stars: 1
   - name: "ccai-food-security-tutorial"
     url: "https://github.com/Akramz/ccai-food-security-tutorial"
     created: "2026-07-14"

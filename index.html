@@ -43,7 +43,9 @@ permalink: /
 
 <h2>GitHub</h2>
 <ul>
-{%- assign code = d.code | sort: "created" | reverse -%}
+{%- assign pinned = d.code | where_exp: "p", "p.pin" | sort: "pin" -%}
+{%- assign others = d.code | where_exp: "p", "p.pin == nil" | sort: "created" | reverse -%}
+{%- assign code = pinned | concat: others -%}
 {%- for p in code %}
 <li><a href="{{ p.url | relative_url }}" target="_blank">{{ p.name }}</a>: {{ p.desc }}{% if p.stars > 0 %} ★&nbsp;{{ p.stars }}{% endif %}</li>
 {%- endfor %}
