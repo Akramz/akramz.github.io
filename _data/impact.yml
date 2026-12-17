@@ -65,11 +65,6 @@ code:
     created: "2026-10-07"
     desc: "Audit crop-map accuracy when field labels are biased."
     stars: 9
-  - name: "dotfiles"
-    url: "https://github.com/Akramz/dotfiles"
-    created: "2026-10-17"
-    desc: "My OS + coding-agent setup."
-    stars: 1
   - name: "ccai-food-security-tutorial"
     url: "https://github.com/Akramz/ccai-food-security-tutorial"
     created: "2026-07-14"
