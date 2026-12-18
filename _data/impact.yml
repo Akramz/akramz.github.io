@@ -4,7 +4,7 @@ code:
     pin: 1
     created: "2026-12-11"
     desc: "Agents that turn satellite imagery into maps, and check their own work."
-    stars: 34
+    stars: 41
   - name: "Hands-on ML notes"
     url: "https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"
     created: "2019-09-27"
@@ -21,7 +21,7 @@ code:
     pin: 2
     created: "2025-11-12"
     desc: "Global building density & height maps."
-    stars: 85
+    stars: 86
   - name: "end-to-end-gee"
     url: "https://github.com/Akramz/end-to-end-gee"
     created: "2021-06-19"
