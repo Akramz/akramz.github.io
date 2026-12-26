@@ -1,38 +1,20 @@
 ---
 layout: default
 ---
-
-{%-include site_header.html-%}
-
+{% include site_header.html %}
+<main>
 <article>
-  <p class="post-meta">
-    <time datetime="{{ page.date }}">{{ page.date | date: "%Y-%m-%d" }}</time>
-    <span class="count-slot" data-count-path="{{ page.url | relative_url }}"></span>
-  </p>
-  
-  <h1>{{ page.title }}</h1>
-
-  {{ content }}
-
-  <hr>
-  <footer class="post-footer">
-    <button type="button" class="upvote" data-upvote-key="upvote-{{ page.url | slugify }}"
-            aria-pressed="false" aria-label="Upvote this post" title="Upvote this post">
-      <svg class="upvote-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-        <path d="M8 2 L14 8 L11 8 L11 14 L5 14 L5 8 L2 8 Z"/>
-      </svg>
-      <span class="upvote-count" aria-live="polite">0</span>
-    </button>
-
-    <p class="post-subscribe">Like this?
-      <a href="{{ "/feed.xml" | relative_url }}">RSS</a>
-      &middot; <a class="share" target="_blank" rel="noopener"
-           href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}&amp;via={{ site.twitter_username }}">Twitter</a>
-      &middot; <a class="share" target="_blank" rel="noopener"
-           href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}">LinkedIn</a>
-      &middot; <a class="share" target="_blank" rel="noopener"
-           href="https://news.ycombinator.com/submitlink?u={{ page.url | absolute_url | url_encode }}&amp;t={{ page.title | url_encode }}">Hacker News</a>
-      &middot; <a class="share copy-link" data-copy href="{{ page.url | absolute_url }}">Copy link</a>
-    </p>
-  </footer>
+<p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time> <span id="views"></span></p>
+<h1>{{ page.title }}</h1>
+{{ content }}
 </article>
+<hr>
+<button type="button" id="upvote" data-key="upvote-{{ page.url | slugify }}" aria-pressed="false" aria-label="Upvote this post">▲ <span>0</span></button>
+<p>Like this?
+<a href="{{ '/feed.xml' | relative_url }}">RSS</a> ·
+<a target="_blank" href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}&amp;via={{ site.twitter_username }}">Twitter</a> ·
+<a target="_blank" href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}">LinkedIn</a> ·
+<a target="_blank" href="https://news.ycombinator.com/submitlink?u={{ page.url | absolute_url | url_encode }}&amp;t={{ page.title | url_encode }}">Hacker News</a> ·
+<a id="copy" href="{{ page.url | absolute_url }}">Copy link</a></p>
+</main>
+<script src="{{ '/assets/js/counters.js' | relative_url }}" data-counter="https://{{ site.goat_counter }}.goatcounter.com/counter/" defer></script>

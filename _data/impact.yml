@@ -4,12 +4,12 @@ code:
     pin: 1
     created: "2026-12-11"
     desc: "Agents that turn satellite imagery into maps, and check their own work."
-    stars: 41
+    stars: 52
   - name: "Hands-on ML notes"
     url: "https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"
     created: "2019-09-27"
     desc: "Notes and exercise solutions for Hands-On ML, Part I."
-    stars: 1085
+    stars: 1083
   - name: "building-damage-assessment"
     url: "https://github.com/microsoft/building-damage-assessment"
     pin: 3
@@ -26,7 +26,7 @@ code:
     url: "https://github.com/Akramz/end-to-end-gee"
     created: "2021-06-19"
     desc: "End-to-end Google Earth Engine, in notebooks."
-    stars: 78
+    stars: 77
   - name: "pytorch-cloud-geotiff-optimization"
     url: "https://github.com/microsoft/pytorch-cloud-geotiff-optimization"
     pin: 5
@@ -38,13 +38,13 @@ code:
     pin: 4
     created: "2025-03-19"
     desc: "Sample EO training data under a budget."
-    stars: 57
+    stars: 58
   - name: "GeoFaham"
     url: "https://github.com/microsoft/GeoFaham"
     pin: 6
     created: "2026-03-10"
     desc: "Ask geospatial questions in plain language; AI agents do the work."
-    stars: 52
+    stars: 55
   - name: "Sims"
     url: "https://github.com/microsoft/Sims"
     created: "2024-09-12"
@@ -54,7 +54,7 @@ code:
     url: "https://github.com/GeoAIAfrica/interactive_geospatial_mapping"
     created: "2024-02-27"
     desc: "AMLD 2024 geospatial workshop."
-    stars: 21
+    stars: 20
   - name: "rice-irrigation-mapping-s1s2"
     url: "https://github.com/microsoft/rice-irrigation-mapping-s1s2"
     created: "2025-10-16"
@@ -80,8 +80,8 @@ code:
     created: "2026-10-27"
     desc: "Agent-ready Python research repos."
     stars: 1
-  - name: "mpc"
-    url: "https://github.com/Akramz/mpc"
+  - name: "overhead"
+    url: "https://github.com/Akramz/overhead"
     created: "2026-10-28"
     desc: "Let AI agents read Planetary Computer data."
     stars: 1
