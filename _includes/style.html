@@ -10,4 +10,6 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 760px) { .row { flex-direction: column; } .row picture { flex-basis: auto; } }
 pre { overflow-x: auto; }
 summary { padding: .3em 0; cursor: pointer; }
+.item > summary { padding: 0; list-style: none; width: fit-content; color: LinkText; text-decoration: underline; }
+.item > summary::-webkit-details-marker { display: none; }
 </style>

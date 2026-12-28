@@ -23,8 +23,6 @@ seo: { type: Person }
 </div>
 {%- endfor %}
 
-<p>I'm Akram Zaytar, I work on geospatial AI: turning satellite imagery into useful information that people in agriculture, disaster response, and public policy can use. My recent work covers agricultural mapping, global urban mapping, data-efficient methods in remote sensing, and using AI agents for Geospatial work.</p>
-
 <h2>Papers</h2>
 <ul>
 {%- assign papers = d.papers | sort: "date" | reverse -%}
@@ -43,21 +41,23 @@ seo: { type: Person }
 {%- endfor %}
 </ul>
 
-<h2>Blog</h2>
+<h2>Notes</h2>
 <ul>
 {%- assign weekly = site.posts | where_exp: "p", "p.title contains 'Weekly reads'" -%}
 {%- for p in site.posts %}{% unless p.title contains "Weekly reads" %}
 <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> ({{ p.date | date: "%Y" }})</li>
 {%- endunless %}{% endfor %}
-</ul>
-<details>
-<summary>Weekly reads</summary>
+<li>
+<details class="item">
+<summary>Weekly Reads</summary>
 <ul>
 {%- for p in weekly %}
 <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> ({{ p.date | date: "%Y-%m-%d" }})</li>
 {%- endfor %}
 </ul>
 </details>
+</li>
+</ul>
 
 <h2>Talks</h2>
 <ul>
@@ -74,7 +74,7 @@ seo: { type: Person }
 <summary>People I read</summary>
 <ul>
 {%- for p in site.data.people %}
-<li><a href="{{ p.url }}" target="_blank">{{ p.name }}</a></li>
+<li>{% if p.urls %}{{ p.name }} ({% for url in p.urls %}<a href="{{ url }}" target="_blank">[{{ forloop.index }}]</a>{% unless forloop.last %}, {% endunless %}{% endfor %}){% else %}<a href="{{ p.url }}" target="_blank">{{ p.name }}</a>{% endif %}</li>
 {%- endfor %}
 </ul>
 </details>

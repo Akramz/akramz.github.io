@@ -1,0 +1,27 @@
+name: Refresh GitHub stars
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/refresh_stars.py
+      - name: Commit and rebuild the site
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Refresh GitHub star counts"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

@@ -4,7 +4,7 @@ sitemap: false
 ---
 # Akram Zaytar
 
-> Applied research scientist at Microsoft's AI for Good Lab working on geospatial machine learning: satellite imagery to maps for agriculture, disasters, and public goods. This is his personal site: open-source code, papers, and blog posts.
+> Applied research scientist at Microsoft's AI for Good Lab working on geospatial machine learning: satellite imagery to maps for agriculture, disasters, and public goods. This is his personal site: open-source code, papers, and notes.
 
 Pages: [Contact]({{ '/contact/' | absolute_url }}) · [Privacy]({{ '/privacy/' | absolute_url }}) · [Sitemap]({{ '/sitemap.xml' | absolute_url }}) · [RSS]({{ '/feed.xml' | absolute_url }})
 {%- assign d = site.data.impact %}
@@ -23,14 +23,13 @@ Pages: [Contact]({{ '/contact/' | absolute_url }}) · [Privacy]({{ '/privacy/' |
 - [{{ p.name }}]({{ p.url | absolute_url }}): {{ p.desc }}{% if p.stars > 0 %} ★ {{ p.stars }}{% endif %}
 {%- endfor %}
 
-## Blog
+## Notes
 {% for p in site.posts %}{% unless p.title contains "Weekly reads" %}
 - [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.date | date: "%Y-%m-%d" }}
 {%- endunless %}{% endfor %}
-
-## Weekly reads
-{% for p in site.posts %}{% if p.title contains "Weekly reads" %}
-- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.date | date: "%Y-%m-%d" }}
+- Weekly Reads
+{%- for p in site.posts %}{% if p.title contains "Weekly reads" %}
+  - [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.date | date: "%Y-%m-%d" }}
 {%- endif %}{% endfor %}
 
 ## Talks
@@ -46,5 +45,5 @@ Pages: [Contact]({{ '/contact/' | absolute_url }}) · [Privacy]({{ '/privacy/' |
 
 ## People I read
 {% for p in site.data.people %}
-- [{{ p.name }}]({{ p.url }})
+- {% if p.urls %}{{ p.name }} ({% for url in p.urls %}[{{ forloop.index }}]({{ url }}){% unless forloop.last %}, {% endunless %}{% endfor %}){% else %}[{{ p.name }}]({{ p.url }}){% endif %}
 {%- endfor %}
